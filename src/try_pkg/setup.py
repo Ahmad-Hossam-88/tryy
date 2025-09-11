@@ -20,6 +20,10 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'humidity_node = try_pkg.humidity_node:main',
+            'pressure_node = try_pkg.pressure_node:main',
+            'temperature_node = try_pkg.temperature_node:main',
+            'monitor_node = try_pkg.monitor_node:main',
         ],
     },
 )

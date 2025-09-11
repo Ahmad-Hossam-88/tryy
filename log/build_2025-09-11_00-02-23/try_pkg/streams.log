@@ -1,0 +1,49 @@
+[0.977s] Invoking command in '/root/ros2_ws/src/try_pkg': PYTHONPATH=/root/ros2_ws/build/try_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/try_pkg/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/try_pkg build --build-base /root/ros2_ws/build/try_pkg/build install --record /root/ros2_ws/build/try_pkg/install.log --single-version-externally-managed install_data
+[1.436s] running egg_info
+[1.439s] creating ../../build/try_pkg/try_pkg.egg-info
+[1.441s] writing ../../build/try_pkg/try_pkg.egg-info/PKG-INFO
+[1.447s] writing dependency_links to ../../build/try_pkg/try_pkg.egg-info/dependency_links.txt
+[1.453s] writing entry points to ../../build/try_pkg/try_pkg.egg-info/entry_points.txt
+[1.456s] writing requirements to ../../build/try_pkg/try_pkg.egg-info/requires.txt
+[1.459s] writing top-level names to ../../build/try_pkg/try_pkg.egg-info/top_level.txt
+[1.464s] writing manifest file '../../build/try_pkg/try_pkg.egg-info/SOURCES.txt'
+[1.484s] reading manifest file '../../build/try_pkg/try_pkg.egg-info/SOURCES.txt'
+[1.523s] writing manifest file '../../build/try_pkg/try_pkg.egg-info/SOURCES.txt'
+[1.527s] running build
+[1.528s] running build_py
+[1.532s] creating /root/ros2_ws/build/try_pkg/build
+[1.533s] creating /root/ros2_ws/build/try_pkg/build/lib
+[1.534s] creating /root/ros2_ws/build/try_pkg/build/lib/try_pkg
+[1.541s] copying try_pkg/humidity_node.py -> /root/ros2_ws/build/try_pkg/build/lib/try_pkg
+[1.553s] copying try_pkg/monitor_node.py -> /root/ros2_ws/build/try_pkg/build/lib/try_pkg
+[1.566s] copying try_pkg/pressure_node.py -> /root/ros2_ws/build/try_pkg/build/lib/try_pkg
+[1.579s] copying try_pkg/temperature_node.py -> /root/ros2_ws/build/try_pkg/build/lib/try_pkg
+[1.593s] copying try_pkg/__init__.py -> /root/ros2_ws/build/try_pkg/build/lib/try_pkg
+[1.601s] running install
+[1.602s] running install_lib
+[1.616s] creating /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg
+[1.628s] copying /root/ros2_ws/build/try_pkg/build/lib/try_pkg/humidity_node.py -> /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg
+[1.648s] copying /root/ros2_ws/build/try_pkg/build/lib/try_pkg/monitor_node.py -> /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg
+[1.668s] copying /root/ros2_ws/build/try_pkg/build/lib/try_pkg/pressure_node.py -> /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg
+[1.689s] copying /root/ros2_ws/build/try_pkg/build/lib/try_pkg/temperature_node.py -> /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg
+[1.708s] copying /root/ros2_ws/build/try_pkg/build/lib/try_pkg/__init__.py -> /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg
+[1.731s] byte-compiling /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg/humidity_node.py to humidity_node.cpython-310.pyc
+[1.754s] byte-compiling /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg/monitor_node.py to monitor_node.cpython-310.pyc
+[1.781s] byte-compiling /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg/pressure_node.py to pressure_node.cpython-310.pyc
+[1.805s] byte-compiling /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg/temperature_node.py to temperature_node.cpython-310.pyc
+[1.835s] byte-compiling /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg/__init__.py to __init__.cpython-310.pyc
+[1.854s] running install_data
+[1.859s] creating /root/ros2_ws/install/try_pkg/share/ament_index
+[1.860s] creating /root/ros2_ws/install/try_pkg/share/ament_index/resource_index
+[1.862s] creating /root/ros2_ws/install/try_pkg/share/ament_index/resource_index/packages
+[1.868s] copying resource/try_pkg -> /root/ros2_ws/install/try_pkg/share/ament_index/resource_index/packages
+[1.884s] copying package.xml -> /root/ros2_ws/install/try_pkg/share/try_pkg
+[1.893s] running install_egg_info
+[1.903s] Copying ../../build/try_pkg/try_pkg.egg-info to /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg-0.0.0-py3.10.egg-info
+[2.059s] running install_scripts
+[2.105s] Installing humidity_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.111s] Installing monitor_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.121s] Installing pressure_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.131s] Installing temperature_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.142s] writing list of installed files to '/root/ros2_ws/build/try_pkg/install.log'
+[2.163s] Invoked command in '/root/ros2_ws/src/try_pkg' returned '0': PYTHONPATH=/root/ros2_ws/build/try_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/try_pkg/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/try_pkg build --build-base /root/ros2_ws/build/try_pkg/build install --record /root/ros2_ws/build/try_pkg/install.log --single-version-externally-managed install_data

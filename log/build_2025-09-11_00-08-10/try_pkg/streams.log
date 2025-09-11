@@ -1,0 +1,24 @@
+[1.087s] Invoking command in '/root/ros2_ws/src/try_pkg': PYTHONPATH=/root/ros2_ws/build/try_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/try_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/try_pkg build --build-base /root/ros2_ws/build/try_pkg/build install --record /root/ros2_ws/build/try_pkg/install.log --single-version-externally-managed install_data
+[1.575s] running egg_info
+[1.578s] writing ../../build/try_pkg/try_pkg.egg-info/PKG-INFO
+[1.583s] writing dependency_links to ../../build/try_pkg/try_pkg.egg-info/dependency_links.txt
+[1.587s] writing entry points to ../../build/try_pkg/try_pkg.egg-info/entry_points.txt
+[1.590s] writing requirements to ../../build/try_pkg/try_pkg.egg-info/requires.txt
+[1.591s] writing top-level names to ../../build/try_pkg/try_pkg.egg-info/top_level.txt
+[1.613s] reading manifest file '../../build/try_pkg/try_pkg.egg-info/SOURCES.txt'
+[1.659s] writing manifest file '../../build/try_pkg/try_pkg.egg-info/SOURCES.txt'
+[1.661s] running build
+[1.662s] running build_py
+[1.701s] running install
+[1.702s] running install_lib
+[1.811s] running install_data
+[1.828s] running install_egg_info
+[1.836s] removing '/root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[1.871s] Copying ../../build/try_pkg/try_pkg.egg-info to /root/ros2_ws/install/try_pkg/lib/python3.10/site-packages/try_pkg-0.0.0-py3.10.egg-info
+[2.025s] running install_scripts
+[2.069s] Installing humidity_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.075s] Installing monitor_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.083s] Installing pressure_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.089s] Installing temperature_node script to /root/ros2_ws/install/try_pkg/lib/try_pkg
+[2.097s] writing list of installed files to '/root/ros2_ws/build/try_pkg/install.log'
+[2.121s] Invoked command in '/root/ros2_ws/src/try_pkg' returned '0': PYTHONPATH=/root/ros2_ws/build/try_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/try_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/try_pkg build --build-base /root/ros2_ws/build/try_pkg/build install --record /root/ros2_ws/build/try_pkg/install.log --single-version-externally-managed install_data
